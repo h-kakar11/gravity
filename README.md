@@ -35,6 +35,11 @@ wire protocol every hop above uses.
 
 ## Quick start
 
+**One click on Windows:** double-click `Gravity.cmd`. It builds only what is missing or out of date (the first run takes
+10-20 minutes), opens Gravity, and adds a **Gravity** shortcut to the Start menu and Desktop: press Win, type *Gravity*,
+right-click it and choose **Pin to taskbar**. After a `git pull`, launch again to rebuild what changed. It names any
+missing tool (with its `winget` command) rather than installing it; `Gravity.cmd -Shortcuts` recreates the shortcuts.
+
 Prerequisites and full instructions: `docs/development.md`. To validate a change, run
 `.\scripts\ci-local.ps1` (see `docs/local-ci.md`) — it mirrors CI's checks locally, no
 GitHub Actions runner needed. Short version of building/running by hand:
